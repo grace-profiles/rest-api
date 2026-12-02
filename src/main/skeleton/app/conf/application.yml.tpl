@@ -13,12 +13,10 @@ spring:
             check-template-location: false
     devtools:
         restart:
+            additional-paths: app/boot,app/conf,app/controllers,app/i18n
             additional-exclude:
-                - '*.gsp'
-                - '**/*.gsp'
-                - '*.gson'
-                - '**/*.gson'
-                - 'logback.groovy'
-                - '*.properties'<% if (project.hasFeature('hibernate')) { %>
+                - 'application*.yml'
+                - 'messages*.properties'
+                - '**/*.groovy'<% if (project.hasFeature('hibernate')) { %>
     jpa:
         open-in-view: false<% } %>
