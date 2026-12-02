@@ -1,0 +1,1812 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+                      "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+    <head>
+        <title>Grace Profile : REST API 2025.0.0-M1</title>
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <link rel="stylesheet" href="../css/main.css" type="text/css" media="screen, print" title="Style" charset="utf-8" />
+        <link rel="stylesheet" href="../css/pdf.css" type="text/css" media="print" title="PDF" charset="utf-8" />
+    <script type="text/javascript">
+function addJsClass(el) {
+    var classes = document.body.className.split(" ");
+    classes.push("js");
+    document.body.className = classes.join(" ");
+}
+    </script>
+
+    
+    </head>
+
+    <body class="body" onload="addJsClass();">
+        <div id="navigation">
+            <div class="navHeader">
+                
+                <span id="logo">
+                    <a href="https://graceframework.org" title="Go to Grace Framework Website">
+                        <img src="../img/grace.svg" alt="Grace Framework" />
+                    </a>
+                </span>
+                
+                <div class="docHeader">
+                    <h1 class="docTitle">Grace Profile : REST API</h1>
+                    <h3 class="docSubTitle">A profile for REST API applications</h3>
+                    <span class="docVersion">2025.0.0-M1</span>
+                </div>
+            </div>
+            <div class="navLinks">
+                <ul>
+                    <li>
+                        <div id="nav-summary" onmouseover="toggleNavSummary(false)" onmouseout="toggleNavSummary(true)">
+                            <a href="../guide/index.html" class="button">Table of contents</a>
+                            <div id="nav-summary-childs" style="display:none;">
+                                
+                                <div class="toc-item" style="margin-left:0"><a href="#introduction"><strong>1</strong><span>Introduction</span></a></div>
+                                
+                                <div class="toc-item" style="margin-left:0"><a href="#releases"><strong>2</strong><span>Release History</span></a></div>
+                                
+                                <div class="toc-item" style="margin-left:0"><a href="#upgrade"><strong>3</strong><span>Upgrade</span></a></div>
+                                
+                                <div class="toc-item" style="margin-left:0"><a href="#profileinfo"><strong>4</strong><span>Profile Info</span></a></div>
+                                
+                                <div class="toc-item" style="margin-left:0"><a href="#support"><strong>5</strong><span>Support</span></a></div>
+                                
+                            </div>
+                        </div>
+                    </li>
+                    <li class="separator selected">
+                        <a id="ref-button" onclick="localToggle(); return false;" href="#">Quick Reference</a>
+                    </li>
+                </ul>
+
+            </div>
+        </div>
+
+        <table id="colset" cellpadding="0" cellspacing="0">
+            <tr>
+                <td id="col1">
+                    <div id="main" class="corner-all">
+
+                        <span id='toggle-col1' class="toggle">(<a href="#" onclick="localToggle(); return false;">Quick Reference</a>)</span>
+
+                        <div class="project">
+                            <h1>Grace Profile : REST API</h1>
+                            <p><strong>Authors:</strong> Michael Yan</p>
+                            <p><strong>Version:</strong> 2025.0.0-M1</p>
+                            
+                        </div>
+
+                        
+                        <div id="table-of-content">
+                            <h2>Table of Contents</h2>
+                            
+                            <div class="toc-item" style="margin-left:0px"><a href="#introduction"><strong>1</strong><span>Introduction</span></a></div>
+                            
+                            <div class="toc-item" style="margin-left:0px"><a href="#releases"><strong>2</strong><span>Release History</span></a></div>
+                            
+                            <div class="toc-item" style="margin-left:10px"><a href="#2024.x"><strong>2.1</strong><span>What's new in 2024.x</span></a></div>
+                            
+                            <div class="toc-item" style="margin-left:10px"><a href="#2023.x"><strong>2.2</strong><span>What's new in 2023.x</span></a></div>
+                            
+                            <div class="toc-item" style="margin-left:0px"><a href="#upgrade"><strong>3</strong><span>Upgrade</span></a></div>
+                            
+                            <div class="toc-item" style="margin-left:0px"><a href="#profileinfo"><strong>4</strong><span>Profile Info</span></a></div>
+                            
+                            <div class="toc-item" style="margin-left:0px"><a href="#support"><strong>5</strong><span>Support</span></a></div>
+                            
+                            <div style="clear:both" ></div>
+                        </div>
+                        
+                        
+
+<h1 id="introduction"><a class="anchor" href="#introduction"></a>1 Introduction</h1>
+
+<div class='contribute-btn'>
+    <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/grace-profiles/rest-api/edit/2025.0.x/docs/guide/introduction.adoc"'>
+        <i class='fa fa-pencil-square-o'></i> Improve this doc
+    </button>
+</div>
+
+
+<div class="paragraph">
+<p>Grace Profiles encapsulate project commands, templates, and plugins.</p>
+</div>
+<div class="paragraph">
+<p>To create an application using the <code>rest-api</code> profile you can use the next command:</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="CodeRay highlight"><code data-lang="console">$ grace create-app com.example.myapp --profile=rest-api</code></pre>
+</div>
+</div>
+
+
+<h1 id="releases"><a class="anchor" href="#releases"></a>2 Release History</h1>
+
+<div class='contribute-btn'>
+    <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/grace-profiles/rest-api/edit/2025.0.x/docs/guide/releases.adoc"'>
+        <i class='fa fa-pencil-square-o'></i> Improve this doc
+    </button>
+</div>
+
+
+<div class="paragraph">
+<p>To make it easier for users to use and upgrade, Profile adopts a version policy consistent with the <a href="https://github.com/graceframework/grace-framework">Grace Framework</a>.</p>
+</div>
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 50%;">
+<col style="width: 50%;">
+</colgroup>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Profile Version</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Grace Version</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://github.com/grace-profiles/rest-api/tree/2024.2.x">2024.2.x</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">2024.2.x</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://github.com/grace-profiles/rest-api/tree/2024.1.x">2024.1.x</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">2024.1.x</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://github.com/grace-profiles/rest-api/tree/2024.0.x">2024.0.x</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">2024.0.x</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://github.com/grace-profiles/rest-api/tree/2023.3.x">2023.3.x</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">2023.3.x</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://github.com/grace-profiles/rest-api/tree/2023.2.x">2023.2.x</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">2023.2.x</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://github.com/grace-profiles/rest-api/tree/2023.1.x">2023.1.x</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">2023.1.x</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://github.com/grace-profiles/rest-api/tree/2023.0.x">2023.0.x</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">2023.0.x</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://github.com/grace-profiles/rest-api/tree/2022.2.x">2022.2.x</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">2022.2.x</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://github.com/grace-profiles/rest-api/tree/2022.1.x">2022.1.x</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">2022.1.x</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="https://github.com/grace-profiles/rest-api/tree/2022.0.x">2022.0.x</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">2022.0.x</p></td>
+</tr>
+</tbody>
+</table>
+
+
+<h2 id="2024.x"><a class="anchor" href="#2024.x"></a>2.1 What's new in 2024.x</h2>
+
+<div class='contribute-btn'>
+    <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/grace-profiles/rest-api/edit/2025.0.x/docs/guide/releases/2024.x.adoc"'>
+        <i class='fa fa-pencil-square-o'></i> Improve this doc
+    </button>
+</div>
+
+
+<div class="sect2">
+<h3 id="_2024_2_1">2024.2.1</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/rest-api/releases/tag/v2024.2.1">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Add release notes for 2024.2.1</p>
+</li>
+<li>
+<p>Update README</p>
+</li>
+<li>
+<p>Update guides</p>
+</li>
+<li>
+<p>Update application.yml and logback-spring.xml for Dev Tools <a href="https://github.com/grace-profiles/rest-api/issues/105">#105</a></p>
+</li>
+<li>
+<p>Update the description and urls in HELP.md <a href="https://github.com/grace-profiles/rest-api/issues/103">#103</a></p>
+</li>
+<li>
+<p>Delete extra <code>management.endpoints</code> in application.yml <a href="https://github.com/grace-profiles/rest-api/issues/101">#101</a></p>
+</li>
+<li>
+<p>Replace deprecated <code>buildDir</code> variable in build.gradle <a href="https://github.com/grace-profiles/rest-api/issues/99">#99</a></p>
+</li>
+<li>
+<p>Update skeleton: upgrade to Gradle 8.14.8 <a href="https://github.com/grace-profiles/rest-api/issues/93">#93</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace 2024.2.0 <a href="https://github.com/grace-profiles/rest-api/issues/95">#95</a></p>
+</li>
+<li>
+<p>Upgrade to Grace Profile: Base 2024.2.1 <a href="https://github.com/grace-profiles/rest-api/issues/97">#97</a></p>
+</li>
+<li>
+<p>Upgrade to Gradle 8.14.8 <a href="https://github.com/grace-profiles/rest-api/issues/92">#92</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2024.2.1</p>
+</li>
+<li>
+<p>Next development version: 2024.2.1-SNAPSHOT</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2024_2_0">2024.2.0</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/rest-api/releases/tag/v2024.2.0">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Add release notes for 2024.2.0</p>
+</li>
+<li>
+<p>Update README - Update the badget version of Grace</p>
+</li>
+<li>
+<p>dcff851 Add HELP.md <a href="https://github.com/grace-profiles/rest-api/issues/89">#89</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>0b8815f Upgrade to Grace 2024.1.2 <a href="https://github.com/grace-profiles/rest-api/issues/87">#87</a></p>
+</li>
+<li>
+<p>7084a25 Upgrade to Grace Profile: Base 2024.2.0 <a href="https://github.com/grace-profiles/rest-api/issues/90">#90</a></p>
+</li>
+<li>
+<p>6a2a73c Upgrade Java version in sdkmanrc to 17.0.20-zulu <a href="https://github.com/grace-profiles/rest-api/issues/88">#88</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2024.2.0</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2024_2_0_m1">2024.2.0-M1</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/rest-api/releases/tag/v2024.2.0-M1">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Add release notes for 2024.2.0-M1</p>
+</li>
+<li>
+<p>Update doc.properties - switch to 2024.2.x branch</p>
+</li>
+<li>
+<p>Update README - Update the badget version of Grace - Update the document link</p>
+</li>
+<li>
+<p>Move Base&#8217;s skeleton into the rest-api&#8217;s own skeleton <a href="https://github.com/grace-profiles/rest-api/issues/85">#85</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace 2024.1.1 <a href="https://github.com/grace-profiles/rest-api/issues/84">#84</a></p>
+</li>
+<li>
+<p>Upgrade to Grace Profile: Base 2024.2.0-M1 <a href="https://github.com/grace-profiles/rest-api/issues/86">#86</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2024.2.0-M1</p>
+</li>
+<li>
+<p>Bump actions/checkout from 6 to 7</p>
+</li>
+<li>
+<p>Update GitHub workflows - Switch to '2024.2.x'</p>
+</li>
+<li>
+<p>Next development version: 2024.2.0-SNAPSHOT</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2024_1_0">2024.1.0</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/rest-api/releases/tag/v2024.1.0">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Add release notes for 2024.1.0</p>
+</li>
+<li>
+<p>Update README - Update badge versions of Grace and Groovy</p>
+</li>
+<li>
+<p>Update guide: upgrade.adoc</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace 2024.1.0-RC2 <a href="https://github.com/grace-profiles/rest-api/issues/82">#82</a></p>
+</li>
+<li>
+<p>Upgrade to Grace Profile: Base 2024.1.0 <a href="https://github.com/grace-profiles/rest-api/issues/83">#83</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2024.1.0</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2024_1_0_rc1">2024.1.0-RC1</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/rest-api/releases/tag/v2024.1.0-RC1">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>⭐️ New Features</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Restructure directory structure <a href="https://github.com/grace-profiles/rest-api/issues/81">#81</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Add release notes for 2024.1.0-RC1</p>
+</li>
+<li>
+<p>Update README - Update badge versions of Grace and Groovy</p>
+</li>
+<li>
+<p>Update guide: upgrade.adoc</p>
+</li>
+<li>
+<p>Update templates: rename scaffolding template Spec.groovy to ControllerSpec.groovy <a href="https://github.com/grace-profiles/rest-api/issues/80">#80</a></p>
+</li>
+<li>
+<p>Update templates: <code>JsonViewGrailsPlugin</code> has already been removed <a href="https://github.com/grace-profiles/rest-api/issues/79">#79</a></p>
+</li>
+<li>
+<p>Add .sdkmanrc with latest java version 17.0.19-zulu <a href="https://github.com/grace-profiles/rest-api/issues/76">#76</a></p>
+</li>
+<li>
+<p>Upgrade Release Drafter Gradle Action to v7 <a href="https://github.com/grace-profiles/rest-api/issues/75">#75</a></p>
+</li>
+<li>
+<p>Upgrade GitHub workflows: migrate java distribution from <code>adopt</code> to <code>zulu</code> <a href="https://github.com/grace-profiles/rest-api/issues/74">#74</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace 2024.1.0-M3 <a href="https://github.com/grace-profiles/rest-api/issues/73">#73</a></p>
+</li>
+<li>
+<p>Upgrade to Grace Profile: Base 2024.1.0-RC1 <a href="https://github.com/grace-profiles/rest-api/issues/78">#78</a></p>
+</li>
+<li>
+<p>Upgrade to Gradle 8.14.5 <a href="https://github.com/grace-profiles/rest-api/issues/77">#77</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2024.1.0-RC1</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2024_1_0_m1">2024.1.0-M1</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/rest-api/releases/tag/v2024.1.0-M1">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Add release notes for 2024.1.0-M1</p>
+</li>
+<li>
+<p>Update README</p>
+</li>
+<li>
+<p>Update doc.properties - switch to 2024.1.x branch</p>
+</li>
+<li>
+<p>Don&#8217;t apply <code>war</code> plugin <a href="https://github.com/grace-profiles/rest-api/issues/71">#71</a></p>
+</li>
+<li>
+<p>Using <code>org.graceframework.grace-app</code> instead of <code>org.graceframework.grace-web</code> <a href="https://github.com/grace-profiles/rest-api/issues/70">#70</a></p>
+</li>
+<li>
+<p>Excluding <code>app/i18n/*.properties</code> in the skeleton <a href="https://github.com/grace-profiles/rest-api/issues/69">#69</a></p>
+</li>
+<li>
+<p>Code formatting for <code>ApplicationController</code> in skeleton <a href="https://github.com/grace-profiles/rest-api/issues/68">#68</a></p>
+</li>
+<li>
+<p>Code formatting for all templates <a href="https://github.com/grace-profiles/rest-api/issues/67">#67</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace 2024.1.0-M2 <a href="https://github.com/grace-profiles/rest-api/issues/66">#66</a></p>
+</li>
+<li>
+<p>Upgrade to Grace Profile: Base 2024.1.0-M1 <a href="https://github.com/grace-profiles/rest-api/issues/72">#72</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2024.1.0-M1</p>
+</li>
+<li>
+<p>Upgrade to actions/checkout@v6 <a href="https://github.com/grace-profiles/rest-api/issues/63">#63</a></p>
+</li>
+<li>
+<p>Upgrade to actions/setup-java@v5 <a href="https://github.com/grace-profiles/rest-api/issues/64">#64</a></p>
+</li>
+<li>
+<p>Upgrade to gradle/actions/setup-gradle@v5.0.2 <a href="https://github.com/grace-profiles/rest-api/issues/65">#65</a></p>
+</li>
+<li>
+<p>Switch to '2024.1.x' Update github workflows</p>
+</li>
+<li>
+<p>Next development version: 2024.1.0-SNAPSHOT</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2024_0_0">2024.0.0</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/rest-api/releases/tag/v2024.0.0">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Add release notes for 2024.0.0-RC1</p>
+</li>
+<li>
+<p>Update README - Update badge versions of Grace and Groovy</p>
+</li>
+<li>
+<p>Code formatting for skeleton <a href="https://github.com/grace-profiles/rest-api/issues/61">#61</a></p>
+</li>
+<li>
+<p>Code formatting for all templates <a href="https://github.com/grace-profiles/rest-api/issues/60">#60</a></p>
+</li>
+<li>
+<p>Code formatting for all commands <a href="https://github.com/grace-profiles/rest-api/issues/59">#59</a></p>
+</li>
+<li>
+<p>Commands: change the package name of completer to <code>org.grails.cli.command.completers</code> <a href="https://github.com/grace-profiles/rest-api/issues/57">#57</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace 2024.0.0-RC1 <a href="https://github.com/grace-profiles/rest-api/issues/56">#56</a></p>
+</li>
+<li>
+<p>Upgrade to Grace Profile: Base 2024.0.0 <a href="https://github.com/grace-profiles/rest-api/issues/58">#58</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2024.0.0</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2024_0_0_rc1">2024.0.0-RC1</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/rest-api/releases/tag/v2024.0.0-RC1">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Add release notes for 2024.0.0-RC1</p>
+</li>
+<li>
+<p>Update README - Update badge versions of Grace and Groovy</p>
+</li>
+<li>
+<p>Update copyright in doc.properties</p>
+</li>
+<li>
+<p>Add Gradle task: 'docs' and depend on 'publishGuide'</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace 2024.0.0-M2 <a href="https://github.com/grace-profiles/rest-api/issues/53">#53</a></p>
+</li>
+<li>
+<p>Upgrade to Grace Profile: Base 2024.0.0-RC1 <a href="https://github.com/grace-profiles/rest-api/issues/55">#55</a></p>
+</li>
+<li>
+<p>Upgrade to Gradle 8.14.4 <a href="https://github.com/grace-profiles/rest-api/issues/54">#54</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2024.0.0-RC1</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2024_0_0_m1">2024.0.0-M1</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/rest-api/releases/tag/v2024.0.0-M1">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Add release notes for 2024.0.0-M1</p>
+</li>
+<li>
+<p>Add issue template</p>
+</li>
+<li>
+<p>Update profile.yml: migrate to the new coords of the dependecies</p>
+</li>
+<li>
+<p>Use <code>Metadata.current</code> instead of <code>grailsApplication.metadata</code> to get the application version</p>
+</li>
+<li>
+<p>Update README</p>
+<div class="ulist">
+<ul>
+<li>
+<p>Update document links</p>
+</li>
+<li>
+<p>Update badge version of Grace</p>
+</li>
+<li>
+<p>Update supported versions</p>
+</li>
+</ul>
+</div>
+</li>
+<li>
+<p>Update README - Update badge version of Grace, Groovy</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace 2024.0.0-M1 <a href="https://github.com/grace-profiles/rest-api/issues/50">#50</a></p>
+</li>
+<li>
+<p>Upgrade to Grace Profile: Base 2024.0.0-M1 <a href="https://github.com/grace-profiles/rest-api/issues/52">#52</a></p>
+</li>
+<li>
+<p>Upgrade to Gradle 8.14.3 <a href="https://github.com/grace-profiles/rest-api/issues/51">#51</a></p>
+</li>
+<li>
+<p>Migrate to Central Portal OSSRH Staging API <a href="https://github.com/grace-profiles/rest-api/issues/48">#48</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2024.0.0-M1</p>
+</li>
+<li>
+<p>Update GitHub workflows - Switch to 2024.0.x</p>
+</li>
+<li>
+<p>Next development version: 2024.0.0-SNAPSHOT</p>
+</li>
+<li>
+<p>Update guides for profile info and upgrade</p>
+</li>
+<li>
+<p>Update doc.properties and switch to 2024.0.x branch</p>
+</li>
+</ul>
+</div>
+</div>
+
+
+<h2 id="2023.x"><a class="anchor" href="#2023.x"></a>2.2 What's new in 2023.x</h2>
+
+<div class='contribute-btn'>
+    <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/grace-profiles/rest-api/edit/2025.0.x/docs/guide/releases/2023.x.adoc"'>
+        <i class='fa fa-pencil-square-o'></i> Improve this doc
+    </button>
+</div>
+
+
+<div class="sect2">
+<h3 id="_2023_3_0">2023.3.0</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/rest-api/releases/tag/v2023.3.0">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>⭐️ New Features</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Setup github docs workflows</p>
+</li>
+<li>
+<p>Add documentation for <code>rest-api</code> <a href="https://github.com/grace-profiles/rest-api/issues/41">#41</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Add release notes</p>
+</li>
+<li>
+<p>Templates: use Spring Boot <code>TestRestTemplate</code> to rewrite FunctionalSpec <a href="https://github.com/grace-profiles/rest-api/issues/46">#46</a></p>
+</li>
+<li>
+<p>Templates: remove extra close paren <a href="https://github.com/grace-profiles/rest-api/issues/45">#45</a></p>
+</li>
+<li>
+<p>Update the code style for templates</p>
+</li>
+<li>
+<p>Remove deprecated gradle/actions/wrapper-validation</p>
+</li>
+<li>
+<p>Update documentation - Update profile info</p>
+</li>
+<li>
+<p>Update README</p>
+</li>
+<li>
+<p>Update documentation</p>
+</li>
+<li>
+<p>Update README - Add document links</p>
+</li>
+<li>
+<p>Add LICENSE</p>
+</li>
+<li>
+<p>Update documentation - Update profile info - Update ref/Commands</p>
+</li>
+<li>
+<p>Update templates of the artifacts <a href="https://github.com/grace-profiles/rest-api/issues/44">#44</a></p>
+</li>
+<li>
+<p>Don&#8217;t generate duplicated unit test in <code>generate-all</code> command <a href="https://github.com/grace-profiles/rest-api/issues/43">#43</a></p>
+</li>
+<li>
+<p>Update github workflows - Upgrade to setup-gradle@v4</p>
+</li>
+<li>
+<p>Update the description of Commands <a href="https://github.com/grace-profiles/rest-api/issues/42">#42</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace 2023.3.0-RC2 <a href="https://github.com/grace-profiles/rest-api/issues/40">#40</a></p>
+</li>
+<li>
+<p>Upgrade to Grace 2023.3.0-RC1 <a href="https://github.com/grace-profiles/rest-api/issues/37">#37</a></p>
+</li>
+<li>
+<p>Upgrade to Grace Profile: Base 2023.3.0 <a href="https://github.com/grace-profiles/rest-api/issues/38">#38</a></p>
+</li>
+<li>
+<p>Upgrade to Gradle 8.14 <a href="https://github.com/grace-profiles/rest-api/issues/39">#39</a></p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2023_3_0_rc1">2023.3.0-RC1</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/rest-api/releases/tag/v2023.3.0-RC1">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Update README</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace 2023.3.0-M2 <a href="https://github.com/grace-profiles/rest-api/issues/34">#34</a></p>
+</li>
+<li>
+<p>Upgrade to Grace Profile: Base 2023.3.0-RC1 <a href="https://github.com/grace-profiles/rest-api/issues/35">#35</a></p>
+</li>
+<li>
+<p>Upgrade to Gradle 8.13 <a href="https://github.com/grace-profiles/rest-api/issues/36">#36</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2023.3.0-RC1</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2023_3_0_m2">2023.3.0-M2</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/rest-api/releases/tag/v2023.3.0-M2">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Update README Update badge versions of Grace</p>
+</li>
+<li>
+<p>Remove unused groovyVersion in gradle.properties <a href="https://github.com/grace-profiles/rest-api/issues/33">#33</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace 2023.3.0-M1 <a href="https://github.com/grace-profiles/rest-api/issues/31">#31</a></p>
+</li>
+<li>
+<p>Upgrade to Grace Profile: Base 2023.3.0-M2 <a href="https://github.com/grace-profiles/rest-api/issues/32">#32</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2023.3.0-M2</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2023_3_0_m1">2023.3.0-M1</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/rest-api/releases/tag/v2023.3.0-M1">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Update README Update supported versions</p>
+</li>
+<li>
+<p>Update github workflows Switch to 2023.3.x branch</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace 2023.2.0 <a href="https://github.com/grace-profiles/rest-api/issues/29">#29</a></p>
+</li>
+<li>
+<p>Upgrade to Grace Profile: Base 2023.3.0-M1 <a href="https://github.com/grace-profiles/rest-api/issues/30">#30</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2023.3.0-M1</p>
+</li>
+<li>
+<p>Next development version: 2023.3.0-SNAPSHOT</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2023_2_0">2023.2.0</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/rest-api/releases/tag/v2023.2.0">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Update README</p>
+</li>
+<li>
+<p>Update build scripts to avoid deprecation warnings with Gradle 8 <a href="https://github.com/grace-profiles/rest-api/issues/28">#28</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace 2023.2.0-RC1 <a href="https://github.com/grace-profiles/rest-api/issues/26">#26</a></p>
+</li>
+<li>
+<p>Upgrade to Grace Profile: Base 2023.2.0 <a href="https://github.com/grace-profiles/rest-api/issues/27">#27</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2023.2.0</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2023_2_0_rc1">2023.2.0-RC1</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/rest-api/releases/tag/v2023.2.0-RC1">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace 2023.2.0-M3 <a href="https://github.com/grace-profiles/rest-api/issues/23">#23</a></p>
+</li>
+<li>
+<p>Upgrade to Grace Profile: Base 2023.2.0-RC1 <a href="https://github.com/grace-profiles/rest-api/issues/25">#25</a></p>
+</li>
+<li>
+<p>Upgrade to Gradle 8.12 <a href="https://github.com/grace-profiles/rest-api/issues/24">#24</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2023.2.0-RC1</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2023_2_0_m2">2023.2.0-M2</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/rest-api/releases/tag/v2023.2.0-M2">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Update description for script commands <a href="https://github.com/grace-profiles/rest-api/issues/21">#21</a></p>
+</li>
+<li>
+<p>Skeleton: remove unused <code>app/utils</code> <a href="https://github.com/grace-profiles/rest-api/issues/20">#20</a></p>
+</li>
+<li>
+<p>Update README Update badge of Grace to current version</p>
+</li>
+<li>
+<p>Update skeleton: remove extra default configurations <a href="https://github.com/grace-profiles/rest-api/issues/19">#19</a></p>
+</li>
+<li>
+<p>Add <code>grace-console</code> dependency to <code>rest-api</code> profile <a href="https://github.com/grace-profiles/rest-api/issues/18">#18</a></p>
+</li>
+<li>
+<p>Make all the features be optional <a href="https://github.com/grace-profiles/rest-api/issues/17">#17</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace 2023.2.0-M1 <a href="https://github.com/grace-profiles/rest-api/issues/16">#16</a></p>
+</li>
+<li>
+<p>Upgrade to Grace Profile: Base 2023.2.0-M2 <a href="https://github.com/grace-profiles/rest-api/issues/22">#22</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2023.2.0-M2</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2023_2_0_m1">2023.2.0-M1</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/rest-api/releases/tag/v2023.2.0-M1">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Skeleton: replace all tokens <code>@grails.<strong>@</code> to <code>@grace.</strong></code> <a href="https://github.com/grace-profiles/rest-api/issues/14">#14</a></p>
+</li>
+<li>
+<p>Update github workflows</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace Profile: Base 2023.2.0-M1 <a href="https://github.com/grace-profiles/rest-api/issues/15">#15</a></p>
+</li>
+<li>
+<p>Upgrade to Grace 2023.1.0 <a href="https://github.com/grace-profiles/rest-api/issues/13">#13</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2023.2.0-M1</p>
+</li>
+<li>
+<p>Next development version: 2023.2.0-SNAPSHOT</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2023_1_0">2023.1.0</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/rest-api/releases/tag/v2023.1.0">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Update Badges</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace 2023.1.0-RC1 <a href="https://github.com/grace-profiles/rest-api/issues/10">#10</a></p>
+</li>
+<li>
+<p>Upgrade to Grace Profile: Base 2023.1.0 <a href="https://github.com/grace-profiles/rest-api/issues/12">#12</a></p>
+</li>
+<li>
+<p>Upgrade to Groovy 4.0.24 <a href="https://github.com/grace-profiles/rest-api/issues/11">#11</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2023.1.0</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2023_1_0_rc1">2023.1.0-RC1</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/rest-api/releases/tag/v2023.1.0-RC1">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Use <code>gradlePluginPortal()</code> <a href="https://github.com/grace-profiles/rest-api/issues/8">#8</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace 2023.1.0-M3 <a href="https://github.com/grace-profiles/rest-api/issues/6">#6</a></p>
+</li>
+<li>
+<p>Upgrade to Grace Profile: Base 2023.1.0-RC1 <a href="https://github.com/grace-profiles/rest-api/issues/9">#9</a></p>
+</li>
+<li>
+<p>Upgrade to Gradle Nexus Publish Plugin 2.0.0 <a href="https://github.com/grace-profiles/rest-api/issues/7">#7</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2023.1.0-RC1</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2023_1_0_m3">2023.1.0-M3</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/rest-api/releases/tag/v2023.1.0-M3">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace 2023.1.0-M2 <a href="https://github.com/grace-profiles/rest-api/issues/4">#4</a></p>
+</li>
+<li>
+<p>Upgrade to Grace Profile: Base 2023.1.0-M3 <a href="https://github.com/grace-profiles/rest-api/issues/5">#5</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2023.1.0-M3</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2023_1_0_m2">2023.1.0-M2</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/rest-api/releases/tag/v2023.1.0-M2">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Update skeleton</p>
+</li>
+<li>
+<p>Using <code>spring-boot-starter-web</code> instead of <code>spring-boot-starter-tomcat</code> <a href="https://github.com/grace-profiles/rest-api/issues/2">#2</a></p>
+</li>
+<li>
+<p>Update README</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace 2023.1.0-M1 <a href="https://github.com/grace-profiles/rest-api/issues/1">#1</a></p>
+</li>
+<li>
+<p>Upgrade to Grace Profile: Base 2023.1.0-M2 <a href="https://github.com/grace-profiles/rest-api/issues/3">#3</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2023.1.0-M2</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2023_1_0_m1">2023.1.0-M1</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/rest-api/releases/tag/v2023.1.0-M1">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Update README</p>
+</li>
+<li>
+<p>Update README</p>
+</li>
+<li>
+<p>Update profile.yml</p>
+</li>
+<li>
+<p>Explicit add dependecy <code>converters</code></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Base profile 2023.1.0-M1</p>
+</li>
+<li>
+<p>Upgrade to Groovy 4.0.23</p>
+</li>
+<li>
+<p>Upgrade to Grace 2023.0.2</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2023.1.0-M1</p>
+</li>
+<li>
+<p>Update github workflows</p>
+</li>
+<li>
+<p>Update github workflows</p>
+</li>
+<li>
+<p>Next development version: 2023.1.0-SNAPSHOT</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2023_0_1">2023.0.1</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/rest-api/releases/tag/v2023.0.1">release notes</a></p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2023.0.1</p>
+</li>
+<li>
+<p>Rearrange dependencies</p>
+</li>
+<li>
+<p>Upgrade to Base profile 2023.0.1</p>
+</li>
+<li>
+<p>Upgrade to Grace 2023.0.0</p>
+</li>
+<li>
+<p>Next development version: 2023.0.1-SNAPSHOT</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2023_0_0">2023.0.0</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/rest-api/releases/tag/v2023.0.0">release notes</a></p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2023.0.0</p>
+</li>
+<li>
+<p>Update description of commands</p>
+</li>
+<li>
+<p>Upgrade to Base profile 2023.0.0</p>
+</li>
+<li>
+<p>Rearrange dependencies</p>
+</li>
+<li>
+<p>Upgrade to Grace 2023.0.0-RC2</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2023_0_0_rc2">2023.0.0-RC2</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/rest-api/releases/tag/v2023.0.0-RC2">release notes</a></p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2023.0.0-RC2</p>
+</li>
+<li>
+<p>Update <code>generate-all</code> command</p>
+</li>
+<li>
+<p>Upgrade to Base profile 2023.0.0-RC2</p>
+</li>
+<li>
+<p>Upgrade to Groovy 4.0.22</p>
+</li>
+<li>
+<p>Upgrade to Grace 2023.0.0-RC1</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2023_0_0_rc1">2023.0.0-RC1</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/rest-api/releases/tag/v2023.0.0-RC1">release notes</a></p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2023.0.0-RC1</p>
+</li>
+<li>
+<p>Upgrade to Base profile 2023.0.0-RC1</p>
+</li>
+<li>
+<p>Upgrade to Groovy 4.0.21</p>
+</li>
+<li>
+<p>Upgrade to Grace 2023.0.0-M7</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2023_0_0_m4">2023.0.0-M4</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/rest-api/releases/tag/v2023.0.0-M4">release notes</a></p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2023.0.0-M4</p>
+</li>
+<li>
+<p>Update profile.yml</p>
+</li>
+<li>
+<p>Add artifact profile.yml</p>
+</li>
+<li>
+<p>Upgrade to Base profile 2023.0.0-M5</p>
+</li>
+<li>
+<p>Upgrade to Groovy 4.0.12</p>
+</li>
+<li>
+<p>Upgrade to Grace 2023.0.0-M6</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2023_0_0_m3">2023.0.0-M3</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/rest-api/releases/tag/v2023.0.0-M3">release notes</a></p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2023.0.0-M3</p>
+</li>
+<li>
+<p>Use Java version 17</p>
+</li>
+<li>
+<p>Upgrade to Base profile 2023.0.0-M4</p>
+</li>
+<li>
+<p>Upgrade to Grace 2023.0.0-M5</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2023_0_0_m2">2023.0.0-M2</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/rest-api/releases/tag/v2023.0.0-M2">release notes</a></p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2023.0.0-M2</p>
+</li>
+<li>
+<p>Upgrade to Gradle Wrapper 7.6.4</p>
+</li>
+<li>
+<p>Upgrade to Base profile 2023.0.0-M3</p>
+</li>
+<li>
+<p>Upgrade to Grace 2023.0.0-M4</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_2023_0_0_m1">2023.0.0-M1</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/rest-api/releases/tag/v2023.0.0-M1">release notes</a></p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2023.0.0-M1</p>
+</li>
+<li>
+<p>Update github workflows</p>
+</li>
+<li>
+<p>Upgrade to Gradle Wrapper 7.6.1</p>
+</li>
+<li>
+<p>Upgrade to Base profile 2023.0.0-M2</p>
+</li>
+<li>
+<p>Upgrade to Groovy 4.0.10</p>
+</li>
+<li>
+<p>Upgrade to Grace 2023.0.0-M2</p>
+</li>
+<li>
+<p>Update github workflows</p>
+</li>
+<li>
+<p>Next development version: 2023.0.0-SNAPSHOT</p>
+</li>
+</ul>
+</div>
+</div>
+
+
+<h1 id="upgrade"><a class="anchor" href="#upgrade"></a>3 Upgrade</h1>
+
+<div class='contribute-btn'>
+    <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/grace-profiles/rest-api/edit/2025.0.x/docs/guide/upgrade.adoc"'>
+        <i class='fa fa-pencil-square-o'></i> Improve this doc
+    </button>
+</div>
+
+
+<div class="admonitionblock note">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-note" title="Note"></i>
+</td>
+<td class="content">
+Currently, Grace framework does not provide a direct <code>upgrade</code> command, but it may offer this in the future.
+</td>
+</tr>
+</table>
+</div>
+<div class="paragraph">
+<p>The simplest way is to create two different versions of a new application, and then compare the differences between the two versions using the <code>git-diff</code> command.</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="CodeRay highlight"><code data-lang="console">$ sdk use grace 2025.0.0-M1
+$ grace -v
+$ grace create-app com.example.myapp --profile=rest-api --grace-version=2024.2.0
+$ cd myapp
+$ git init && git add . && git commit -m "Generated by Grace 2024.2.0"
+$ cd ..
+$ grace create-app com.example.myapp --profile=rest-api --force
+$ cd myapp
+$ git diff</code></pre>
+</div>
+</div>
+
+
+<h1 id="profileinfo"><a class="anchor" href="#profileinfo"></a>4 Profile Info</h1>
+
+<div class='contribute-btn'>
+    <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/grace-profiles/rest-api/edit/2025.0.x/docs/guide/profileinfo.adoc"'>
+        <i class='fa fa-pencil-square-o'></i> Improve this doc
+    </button>
+</div>
+
+
+<div class="paragraph">
+<p>You can always get information about the provided command and available features executing
+<code>grace profile-info rest-api</code></p>
+</div>
+<div class="paragraph">
+<p>You will see an output similar to:</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="CodeRay highlight"><code data-lang="console">Profile: rest-api
+Version: 2025.0.0-M1
+Extends: base
+Description: Profile for REST API applications
+
+Provided Commands:
+----------------------------------------------------------------------------------------------------
+Name                           Description
+----------------------------------------------------------------------------------------------------
+about                          About your application's environment
+assemble                       Creates a JAR or WAR archive for production deployment
+bug-report                     Creates a zip file that can be attached to issue reports for the current project [deprecated]
+clean                          Cleans a Grace application's compiled sources
+compile                        Compiles a Grace application
+console                        Runs the Grace interactive console
+create-command                 Creates an Application Command
+create-controller              Creates a Controller
+create-domain-class            Creates a Domain Class
+create-domain-resource         Creates a Domain Class that represents a resource
+create-functional-test         Creates a Functional Test
+create-integration-test        Creates an Integration Test
+create-interceptor             Creates an Interceptor
+create-plugin                  Creates a Dynamic Plugin
+create-restful-controller      Creates a REST Controller
+create-script                  Creates a Groovy Script
+create-service                 Creates a Service
+create-unit-test               Creates a Unit Test
+dependency-report              Prints out the Grace application's dependencies [deprecated]
+generate-all                   Generates a Controller that performs CRUD operations and the associated views
+generate-controller            Generates a Controller that performs REST operations
+generate-functional-test       Generates a Functional Test for a controller that performs REST operations
+generate-unit-test             Generates a Unit Test for a controller that performs REST operations
+generate-views                 Generates the Gson Views
+package                        Packages a Grace application
+run-app                        Runs a Grace application
+run-command                    Executes Grace commands
+run-script                     Executes Groovy scripts in a Grace context
+shell                          Runs the Grace interactive shell
+stats                          Prints statistics about the project
+stop-app                       Stops the running Grace application
+test-app                       Runs the applications tests
+
+Provided Features:
+----------------------------------------------------------------------------------------------------
+Name                           Required  Defaults  Description
+----------------------------------------------------------------------------------------------------
+asset-pipeline                                     Adds support for the Asset Pipeline to the Grace project
+async                                      +       Adds support for the Grace Async
+cache                                      +       Adds support for the Grace Cache abstraction
+database-migration                                 Adds support for Grace Database Migration Plugin
+events                                     +       Adds support for the Grace EventBus abstraction
+geb                                                Adds Apache Geb 8.0, Selenium WebDriver 4.x to run functional tests
+gsp                                                Adds support for GSP to the project
+hibernate                                  +       Adds GORM for Hibernate to the project
+mongodb                                            Adds GORM for MonogoDB to the project
+rest                                               Adds support for JSON and Markup Views to the project</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>The above list includes all the commands and features from it&#8217;s parent profile.</p>
+</div>
+<div class="paragraph">
+<p>But if you want only show it&#8217;s own commands and features, you can execute <code>grace profile-info rest-api --only</code>.
+You will see thant <code>rest-api</code> profile provides some more commands and features below:</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="CodeRay highlight"><code data-lang="console">Profile: rest-api
+Version: 2025.0.0-M1
+Extends: base
+Description: Profile for REST API applications
+
+Provided Commands:
+----------------------------------------------------------------------------------------------------
+Name                           Description
+----------------------------------------------------------------------------------------------------
+create-controller              Creates a Controller
+create-domain-resource         Creates a Domain Class that represents a resource
+create-functional-test         Creates a Functional Test
+create-integration-test        Creates an Integration Test
+create-interceptor             Creates an Interceptor
+create-restful-controller      Creates a REST Controller
+create-service                 Creates a Service
+generate-all                   Generates a Controller that performs CRUD operations and the associated views
+generate-controller            Generates a Controller that performs REST operations
+generate-functional-test       Generates a Functional Test for a controller that performs REST operations
+generate-unit-test             Generates a Unit Test for a controller that performs REST operations
+generate-views                 Generates the Gson Views
+
+Provided Features:
+----------------------------------------------------------------------------------------------------
+Name                           Required  Defaults  Description
+----------------------------------------------------------------------------------------------------</code></pre>
+</div>
+</div>
+
+
+<h1 id="support"><a class="anchor" href="#support"></a>5 Support</h1>
+
+<div class='contribute-btn'>
+    <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/grace-profiles/rest-api/edit/2025.0.x/docs/guide/support.adoc"'>
+        <i class='fa fa-pencil-square-o'></i> Improve this doc
+    </button>
+</div>
+
+
+<div class="paragraph">
+<p>For support, please use the <a href="https://github.com/orgs/graceframework/discussions">Grace Discussions</a> or open an issue on
+<a href="https://github.com/grace-profiles/plugin/issues">Github</a></p>
+</div>
+
+                    </div>
+                </td>
+                <td id="col2">
+            <div class="local clearfix">
+                <div class="local-title">
+                    <a href="../guide/index.html" target="mainFrame">Quick Reference</a>
+                    <span class="toggle">(<a href="#" onclick="localToggle(); return false;">hide</a>)</span>
+                </div>
+                <div class="menu">
+                    
+                    <div class="menu-block"><h1 class="menu-title" onclick="toggleRef(this.parentNode.childNodes[1])">Commands</h1><div class="menu-sub">
+                        
+                        
+                        <div class="menu-item"><a href="../ref/Commands/create-controller.html">create-controller</a>
+                        </div>
+                        
+                        <div class="menu-item"><a href="../ref/Commands/create-domain-resource.html">create-domain-resource</a>
+                        </div>
+                        
+                        <div class="menu-item"><a href="../ref/Commands/create-functional-test.html">create-functional-test</a>
+                        </div>
+                        
+                        <div class="menu-item"><a href="../ref/Commands/create-integration-test.html">create-integration-test</a>
+                        </div>
+                        
+                        <div class="menu-item"><a href="../ref/Commands/create-interceptor.html">create-interceptor</a>
+                        </div>
+                        
+                        <div class="menu-item"><a href="../ref/Commands/create-restful-controller.html">create-restful-controller</a>
+                        </div>
+                        
+                        <div class="menu-item"><a href="../ref/Commands/create-service.html">create-service</a>
+                        </div>
+                        
+                        <div class="menu-item"><a href="../ref/Commands/generate-all.html">generate-all</a>
+                        </div>
+                        
+                        <div class="menu-item"><a href="../ref/Commands/generate-controller.html">generate-controller</a>
+                        </div>
+                        
+                        <div class="menu-item"><a href="../ref/Commands/generate-functional-test.html">generate-functional-test</a>
+                        </div>
+                        
+                        <div class="menu-item"><a href="../ref/Commands/generate-unit-test.html">generate-unit-test</a>
+                        </div>
+                        
+                        <div class="menu-item"><a href="../ref/Commands/generate-views.html">generate-views</a>
+                        </div>
+                        
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </td>
+            </tr>
+        </table>
+
+        <div id="footer">
+            Copyright &copy; 2022-2026 Michael Yan and the original authors. The content is licensed under a Creative Commons Attribution 4.0 International (CC BY SA 4.0) license.
+            
+        </div>
+
+<script type="text/javascript" src="../js/docs.js"></script>
+
+    </body>
+</html>
