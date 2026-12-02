@@ -8,6 +8,7 @@
         <appender-ref ref="CONSOLE" />
     </root>
 
+    <logger name="org.grails.boot.devtools" level="debug" />
     <logger name="org.hibernate.orm.deprecation" level="error" />
     <logger name="@grace.codegen.defaultPackage@.Application" level="info" />
 
