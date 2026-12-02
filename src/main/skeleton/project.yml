@@ -1,0 +1,7 @@
+grails:
+    profile: @grace.profile@
+    app:
+        name: @grace.app.name@
+        version: 0.0.1-SNAPSHOT
+    codegen:
+        defaultPackage: @grace.codegen.defaultPackage@
