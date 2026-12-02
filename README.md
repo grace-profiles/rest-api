@@ -4,8 +4,8 @@
 [![Grace Document](https://img.shields.io/badge/Grace_Document-latest-blue?style=flat&logo=asciidoctor&logoColor=E40046&labelColor=ffffff&color=f49b06)](https://profiles.graceframework.org/rest-api/latest/)
 [![Grace on X](https://img.shields.io/twitter/follow/graceframework?style=social)](https://x.com/graceframework)
 
-[![Groovy Version](https://img.shields.io/badge/Groovy-4.0.33-blue?style=flat&color=4298b8)](https://groovy-lang.org/releasenotes/groovy-4.0.html)
-[![Grace Version](https://img.shields.io/badge/Grace-2024.2.0-blue?style=flat&color=f49b06)](https://github.com/graceframework/grace-framework/releases/tag/v2024.2.0)
+[![Groovy Version](https://img.shields.io/badge/Groovy-5.0.8-blue?style=flat&color=4298b8)](https://groovy-lang.org/releasenotes/groovy-5.0.html)
+[![Grace Version](https://img.shields.io/badge/Grace-2025.0.0-blue?style=flat&color=f49b06)](https://github.com/graceframework/grace-framework/releases/tag/v2025.0.0-M3)
 
 # Grace REST-API Profile
 
@@ -17,6 +17,7 @@ To make it easier for users to use and upgrade, Profile adopts a version policy 
 
 | Profile Version | Grace Version |
 |-----------------|---------------|
+| 2025.0.x        | 2025.0.x      |
 | 2024.2.x        | 2024.2.x      |
 | 2024.1.x        | 2024.1.x      |
 | 2024.0.x        | 2024.0.x      |
@@ -30,7 +31,7 @@ To make it easier for users to use and upgrade, Profile adopts a version policy 
 
 ## Ducumentation
 
-* [2024.2.x](https://profiles.graceframework.org/rest-api/2024.2.x/)
+* [2025.0.x](https://profiles.graceframework.org/rest-api/2025.0.x/)
 
 ## Links
 
