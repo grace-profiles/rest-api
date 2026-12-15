@@ -6,6 +6,8 @@ description:
     description: The name of the Controller
   - flag: force
     description: Whether to override existing files
+    type: boolean
+    required: false
 steps:
   - command: render
     template: templates/artifacts/Controller.groovy

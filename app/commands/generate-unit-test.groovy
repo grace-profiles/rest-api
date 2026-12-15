@@ -4,7 +4,7 @@ description('Generates a Unit Test for a controller that performs REST operation
     usage 'grace generate-unit-test [Domain Class]'
     argument name: 'Domain Class', description: 'The name of the Domain Class', required: true
     completer DomainClassCompleter
-    flag name: 'force', description: 'Whether to overwrite existing files'
+    flag name: 'force', type: 'boolean', description: 'Whether to overwrite existing files', required: false
 }
 
 if (args) {

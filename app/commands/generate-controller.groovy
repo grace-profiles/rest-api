@@ -5,7 +5,7 @@ description('Generates a Controller that performs REST operations') {
     argument name: 'Domain Class', description: 'The name of the Domain Class', required: true
     completer DomainClassCompleter
     synonyms 'generate-resource-controller'
-    flag name: 'force', description: 'Whether to overwrite existing files'
+    flag name: 'force', type: 'boolean', description: 'Whether to overwrite existing files', required: false
 }
 
 if (args) {
