@@ -31,7 +31,7 @@ jobs:
       - name: Get the current version
         id: getversion
         run: |
-          echo "$(cat gradle.properties | grep 'projectVersion=' | awk '{print $1}')" >> "$GITHUB_OUTPUT"
+          echo "$(cat gradle.properties | grep 'version=' | awk '{print $1}')" >> "$GITHUB_OUTPUT"
       - name: Generate Docs
         id: build
         run: ./gradlew docs
@@ -39,7 +39,7 @@ jobs:
         id: deployment
         uses: rainboyan/deploy-github-pages@v1.1.0
         env:
-          VERSION: ${{ steps.getversion.outputs.projectVersion }}
+          VERSION: ${{ steps.getversion.outputs.version }}
           TOKEN: ${{ secrets.GH_TOKEN }}
           BRANCH: gh-pages
           FOLDER: build/docs/manual
