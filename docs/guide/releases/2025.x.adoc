@@ -1,3 +1,28 @@
+=== 2025.0.0-RC1
+
+link:{github}/releases/tag/v2025.0.0-RC1[release notes]
+
+🛠 Improvements
+
+* Add release notes for 2025.0.0-RC1
+* Update profileinfo.adoc link:{github}/issues/119[#119]
+* Update profile.yml - add 'grailsVersion' property link:{github}/issues/118[#118]
+* Correct the group of groovy dependency Profiles support adding Groovy source codes, etc commands, tasks link:{github}/issues/117[#117]
+* Rename projectVersion to version link:{github}/issues/113[#113]
+* Add type and required for `force` option link:{github}/issues/112[#112]
+* Update skeleton: upgrade to Gradle 9.9.4 link:{github}/issues/111[#111]
+* Update rest-api profile.yml See grace-profiles/base#149 link:{github}/issues/110[#110]
+
+🚀 Dependency Upgrades
+
+* Upgrade to Grace 2025.0.0-M4 link:{github}/issues/108[#108]
+* Upgrade to Grace Profile: Base 2025.0.0-RC1 link:{github}/issues/109[#109]
+* Upgrade to Gradle 9.9.4 link:{github}/issues/107[#107]
+
+⚙️ Tasks
+
+* Release v2025.0.0-RC1
+
 === 2025.0.0-M1
 
 link:{github}/releases/tag/v2025.0.0-M1[release notes]
