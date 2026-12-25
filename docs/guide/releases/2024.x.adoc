@@ -6,6 +6,7 @@ link:{github}/releases/tag/v2024.2.2[release notes]
 
 * Add release notes for 2024.2.2
 * Correct the group of groovy dependency Profiles support adding Groovy source codes, etc commands, tasks link:{github}/issues/117[#117]
+* Update skeleton: upgrade to Gradle 8.14.9 link:{github}/issues/120[#120]
 
 🚀 Dependency Upgrades
 
