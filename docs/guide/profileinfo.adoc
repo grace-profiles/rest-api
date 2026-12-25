@@ -7,6 +7,7 @@ You will see an output similar to:
 ----
 Profile: rest-api
 Version: {version}
+Grails Version: 2025.0.0-M1 > *
 Extends: base
 Description: Profile for REST API applications
 
@@ -16,7 +17,6 @@ Name                           Description
 ----------------------------------------------------------------------------------------------------
 about                          About your application's environment
 assemble                       Creates a JAR or WAR archive for production deployment
-bug-report                     Creates a zip file that can be attached to issue reports for the current project [deprecated]
 clean                          Cleans a Grace application's compiled sources
 compile                        Compiles a Grace application
 console                        Runs the Grace interactive console
@@ -32,7 +32,6 @@ create-restful-controller      Creates a REST Controller
 create-script                  Creates a Groovy Script
 create-service                 Creates a Service
 create-unit-test               Creates a Unit Test
-dependency-report              Prints out the Grace application's dependencies [deprecated]
 generate-all                   Generates a Controller that performs CRUD operations and the associated views
 generate-controller            Generates a Controller that performs REST operations
 generate-functional-test       Generates a Functional Test for a controller that performs REST operations
@@ -60,7 +59,7 @@ geb                                                Adds Apache Geb 8.0, Selenium
 gsp                                                Adds support for GSP to the project
 hibernate                                  +       Adds GORM for Hibernate to the project
 mongodb                                            Adds GORM for MonogoDB to the project
-rest                                               Adds support for JSON and Markup Views to the project
+rest                                       +       Adds support for JSON and Markup Views to the project
 ----
 
 The above list includes all the commands and features from it's parent profile.
@@ -72,6 +71,7 @@ You will see thant `rest-api` profile provides some more commands and features b
 ----
 Profile: rest-api
 Version: {version}
+Grails Version: 2025.0.0-M1 > *
 Extends: base
 Description: Profile for REST API applications
 
