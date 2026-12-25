@@ -2,7 +2,7 @@
                       "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
     <head>
-        <title>Grace Profile : REST API 2025.0.0-M1</title>
+        <title>Grace Profile : REST API 2025.0.0-SNAPSHOT</title>
         <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
         <link rel="stylesheet" href="../css/main.css" type="text/css" media="screen, print" title="Style" charset="utf-8" />
         <link rel="stylesheet" href="../css/pdf.css" type="text/css" media="print" title="PDF" charset="utf-8" />
@@ -30,7 +30,7 @@ function addJsClass(el) {
                 <div class="docHeader">
                     <h1 class="docTitle">Grace Profile : REST API</h1>
                     <h3 class="docSubTitle">A profile for REST API applications</h3>
-                    <span class="docVersion">2025.0.0-M1</span>
+                    <span class="docVersion">2025.0.0-SNAPSHOT</span>
                 </div>
             </div>
             <div class="navLinks">
@@ -71,7 +71,7 @@ function addJsClass(el) {
                         <div class="project">
                             <h1>Grace Profile : REST API</h1>
                             <p><strong>Authors:</strong> Michael Yan</p>
-                            <p><strong>Version:</strong> 2025.0.0-M1</p>
+                            <p><strong>Version:</strong> 2025.0.0-SNAPSHOT</p>
                             
                         </div>
 
@@ -195,6 +195,51 @@ function addJsClass(el) {
 </div>
 
 
+<div class="sect2">
+<h3 id="_2024_2_2">2024.2.2</h3>
+<div class="paragraph">
+<p><a href="https://github.com/grace-profiles/rest-api/releases/tag/v2024.2.2">release notes</a></p>
+</div>
+<div class="paragraph">
+<p>🛠 Improvements</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Add release notes for 2024.2.2</p>
+</li>
+<li>
+<p>Correct the group of groovy dependency Profiles support adding Groovy source codes, etc commands, tasks <a href="https://github.com/grace-profiles/rest-api/issues/117">#117</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>🚀 Dependency Upgrades</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Upgrade to Grace 2024.2.1 <a href="https://github.com/grace-profiles/rest-api/issues/115">#115</a></p>
+</li>
+<li>
+<p>Upgrade to Grace Profile: Base 2024.2.2 <a href="https://github.com/grace-profiles/rest-api/issues/116">#116</a></p>
+</li>
+<li>
+<p>Upgrade to Gradle 8.14.9 <a href="https://github.com/grace-profiles/rest-api/issues/114">#114</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>⚙️ Tasks</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Release v2024.2.2</p>
+</li>
+</ul>
+</div>
+</div>
 <div class="sect2">
 <h3 id="_2024_2_1">2024.2.1</h3>
 <div class="paragraph">
@@ -1601,7 +1646,7 @@ Currently, Grace framework does not provide a direct <code>upgrade</code> comman
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="CodeRay highlight"><code data-lang="console">$ sdk use grace 2025.0.0-M1
+<pre class="CodeRay highlight"><code data-lang="console">$ sdk use grace 2025.0.0-SNAPSHOT
 $ grace -v
 $ grace create-app com.example.myapp --profile=rest-api --grace-version=2024.2.0
 $ cd myapp
@@ -1633,7 +1678,8 @@ $ git diff</code></pre>
 <div class="listingblock">
 <div class="content">
 <pre class="CodeRay highlight"><code data-lang="console">Profile: rest-api
-Version: 2025.0.0-M1
+Version: 2025.0.0-SNAPSHOT
+Grails Version: 2025.0.0-M1 > *
 Extends: base
 Description: Profile for REST API applications
 
@@ -1643,7 +1689,6 @@ Name                           Description
 ----------------------------------------------------------------------------------------------------
 about                          About your application's environment
 assemble                       Creates a JAR or WAR archive for production deployment
-bug-report                     Creates a zip file that can be attached to issue reports for the current project [deprecated]
 clean                          Cleans a Grace application's compiled sources
 compile                        Compiles a Grace application
 console                        Runs the Grace interactive console
@@ -1659,7 +1704,6 @@ create-restful-controller      Creates a REST Controller
 create-script                  Creates a Groovy Script
 create-service                 Creates a Service
 create-unit-test               Creates a Unit Test
-dependency-report              Prints out the Grace application's dependencies [deprecated]
 generate-all                   Generates a Controller that performs CRUD operations and the associated views
 generate-controller            Generates a Controller that performs REST operations
 generate-functional-test       Generates a Functional Test for a controller that performs REST operations
@@ -1687,7 +1731,7 @@ geb                                                Adds Apache Geb 8.0, Selenium
 gsp                                                Adds support for GSP to the project
 hibernate                                  +       Adds GORM for Hibernate to the project
 mongodb                                            Adds GORM for MonogoDB to the project
-rest                                               Adds support for JSON and Markup Views to the project</code></pre>
+rest                                       +       Adds support for JSON and Markup Views to the project</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -1700,7 +1744,8 @@ You will see thant <code>rest-api</code> profile provides some more commands and
 <div class="listingblock">
 <div class="content">
 <pre class="CodeRay highlight"><code data-lang="console">Profile: rest-api
-Version: 2025.0.0-M1
+Version: 2025.0.0-SNAPSHOT
+Grails Version: 2025.0.0-M1 > *
 Extends: base
 Description: Profile for REST API applications
 
