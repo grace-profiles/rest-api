@@ -54,7 +54,8 @@ repositories {
 }
 
 dependencies {
-    // implementation "org.codehaus.groovy:groovy:$groovyVersion"
+    // Profiles support adding Groovy source codes
+    // implementation "org.apache.groovy:groovy:$groovyVersion"
     profile "org.graceframework.profiles:base:$baseVersion"
 }
 
